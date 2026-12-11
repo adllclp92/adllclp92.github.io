@@ -22,10 +22,10 @@ window.SITE_DATA = {
       "id": "04ca454348",
       "fichier": "affiches/20261210-affiche-assemblee-generale-du-5-nov-2026-v2.pdf",
       "archive": true,
+      "date_archivage": "2026-11-15",
       "pages": [
         "affiches/20261210-affiche-assemblee-generale-du-5-nov-2026-v2-page1.jpg"
-      ],
-      "date_archivage": "2026-11-15"
+      ]
     },
     {
       "titre": "Aidez-nous à faire remonter les problèmes rencontrés",
@@ -48,7 +48,7 @@ window.SITE_DATA = {
       "numero": "2",
       "id": "6ebea23baa",
       "fichier": "gazettes/20260524-gazette-n2.pdf",
-      "archive": false,
+      "archive": true,
       "pages": [
         "gazettes/20260524-gazette-n2-page1.jpg",
         "gazettes/20260524-gazette-n2-page2.jpg",
@@ -73,7 +73,8 @@ window.SITE_DATA = {
         "gazettes/20260524-gazette-n2-page21.jpg",
         "gazettes/20260524-gazette-n2-page22.jpg",
         "gazettes/20260524-gazette-n2-page23.jpg"
-      ]
+      ],
+      "date_archivage": "2026-12-11"
     },
     {
       "titre": "Gazette n°1",
@@ -108,6 +109,42 @@ window.SITE_DATA = {
         "gazettes/20260301-gazette-n1-page22.jpg"
       ],
       "date_archivage": "2026-11-05"
+    },
+    {
+      "titre": "Gazette n°3",
+      "date": "2026-12-06",
+      "description": "",
+      "numero": "3",
+      "id": "29bb800216",
+      "fichier": "gazettes/20261206-gazette-n3.pdf",
+      "archive": false,
+      "pages": [
+        "gazettes/20261206-gazette-n3-page1.jpg",
+        "gazettes/20261206-gazette-n3-page2.jpg",
+        "gazettes/20261206-gazette-n3-page3.jpg",
+        "gazettes/20261206-gazette-n3-page4.jpg",
+        "gazettes/20261206-gazette-n3-page5.jpg",
+        "gazettes/20261206-gazette-n3-page6.jpg",
+        "gazettes/20261206-gazette-n3-page7.jpg",
+        "gazettes/20261206-gazette-n3-page8.jpg",
+        "gazettes/20261206-gazette-n3-page9.jpg",
+        "gazettes/20261206-gazette-n3-page10.jpg",
+        "gazettes/20261206-gazette-n3-page11.jpg",
+        "gazettes/20261206-gazette-n3-page12.jpg",
+        "gazettes/20261206-gazette-n3-page13.jpg",
+        "gazettes/20261206-gazette-n3-page14.jpg",
+        "gazettes/20261206-gazette-n3-page15.jpg",
+        "gazettes/20261206-gazette-n3-page16.jpg",
+        "gazettes/20261206-gazette-n3-page17.jpg",
+        "gazettes/20261206-gazette-n3-page18.jpg",
+        "gazettes/20261206-gazette-n3-page19.jpg",
+        "gazettes/20261206-gazette-n3-page20.jpg",
+        "gazettes/20261206-gazette-n3-page21.jpg",
+        "gazettes/20261206-gazette-n3-page22.jpg",
+        "gazettes/20261206-gazette-n3-page23.jpg",
+        "gazettes/20261206-gazette-n3-page24.jpg",
+        "gazettes/20261206-gazette-n3-page25.jpg"
+      ]
     }
   ],
   "mentions": {
@@ -140,6 +177,7 @@ window.SITE_DATA = {
     "25c6db28f1": "Gazette n°1",
     "9bf084c075": "Gazette n°2",
     "6ebea23baa": "Gazette n°2",
-    "158e64acf9": "Gazette n°1"
+    "158e64acf9": "Gazette n°1",
+    "29bb800216": "Gazette n°3"
   }
 };
